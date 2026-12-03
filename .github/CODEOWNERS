@@ -2,12 +2,12 @@
 # SPDX-FileCopyrightText: Netresearch DTT GmbH
 
 # Default owners for everything in the repository
-* @netresearch/typo3
+* @lufox-digital/typo3
 
 # CI/CD workflows
-/.github/ @netresearch/typo3
+/.github/ @lufox-digital/typo3
 
 # Core extension code
-/Classes/ @netresearch/typo3
-/Configuration/ @netresearch/typo3
-/Tests/ @netresearch/typo3
+/Classes/ @lufox-digital/typo3
+/Configuration/ @lufox-digital/typo3
+/Tests/ @lufox-digital/typo3

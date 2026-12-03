@@ -21,6 +21,6 @@ permissions: {}
 
 jobs:
   docs:
-    uses: netresearch/typo3-ci-workflows/.github/workflows/docs.yml@main
+    uses: lufox-digital/typo3-ci-workflows/.github/workflows/docs.yml@main
     permissions:
       contents: read
