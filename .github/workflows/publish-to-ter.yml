@@ -8,7 +8,7 @@ on:
 permissions: {}
 jobs:
   publish:
-    uses: netresearch/typo3-ci-workflows/.github/workflows/publish-to-ter.yml@main
+    uses: lufox-digital/typo3-ci-workflows/.github/workflows/publish-to-ter.yml@main
     permissions:
       contents: read
     secrets:
