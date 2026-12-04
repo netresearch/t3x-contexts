@@ -1,5 +1,5 @@
 .. SPDX-License-Identifier: CC-BY-4.0
-.. SPDX-FileCopyrightText: Netresearch DTT GmbH
+.. SPDX-FileCopyrightText: Lufox Digital GmbH
 
 .. include:: /Includes.rst.txt
 
@@ -22,7 +22,7 @@ Multi-channel Contexts
    en
 
 :Author:
-   Netresearch DTT GmbH
+   Lufox Digital GmbH
 
 :License:
    This document is published under the
@@ -95,7 +95,7 @@ and control content visibility across your entire TYPO3 installation.
 
 **Credits**
 
-Developed and maintained by `Netresearch DTT GmbH <https://www.netresearch.de/>`__.
+Developed and maintained by `Lufox Digital GmbH <https://www.lufox.de/>`__.
 
 .. Meta Menu
 

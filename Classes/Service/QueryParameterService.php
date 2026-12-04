@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Copyright (c) 2025-2026 Netresearch DTT GmbH
+ * Copyright (c) 2025-2026 Lufox Digital GmbH
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
@@ -45,10 +45,10 @@ use function array_key_exists;
  * whenever a context record is written or removed. Otherwise a new "getparam"
  * context would never reach "config.linkVars".
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license AGPL-3.0-or-later
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de/
  */
 class QueryParameterService implements SingletonInterface
 {

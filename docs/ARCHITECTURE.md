@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # Architecture
 
 Agent-facing component map for the Contexts extension. For usage documentation see `Documentation/` (rendered at docs.typo3.org).

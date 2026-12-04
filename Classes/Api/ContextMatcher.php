@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Copyright (c) 2025-2026 Netresearch DTT GmbH
+ * Copyright (c) 2025-2026 Lufox Digital GmbH
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
@@ -23,11 +23,11 @@ use Netresearch\Contexts\Context\Container;
  * Load context by alias.
  * Caches results.
  *
- * @author  André Hähnel <andre.haehnel@netresearch.de>
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  André Hähnel <andre.haehnel@lufox.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license AGPL-3.0-or-later
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de/
  */
 class ContextMatcher
 {

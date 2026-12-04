@@ -2,7 +2,7 @@
     "name": "netresearch/contexts",
     "type": "typo3-cms-extension",
     "description": "Multi-channel Contexts - Show, hide or change pages and content in the frontend depending on configurable conditions (contexts).",
-    "homepage": "https://github.com/netresearch/t3x-contexts/",
+    "homepage": "https://github.com/lufox-digital/t3x-contexts/",
     "license": [
         "AGPL-3.0-or-later"
     ],
@@ -12,13 +12,13 @@
         "contexts"
     ],
     "support": {
-        "issues": "https://github.com/netresearch/t3x-contexts/issues",
-        "source": "https://github.com/netresearch/t3x-contexts"
+        "issues": "https://github.com/lufox-digital/t3x-contexts/issues",
+        "source": "https://github.com/lufox-digital/t3x-contexts"
     },
     "authors": [
         {
-            "name": "Netresearch DTT GmbH",
-            "homepage": "https://www.netresearch.de",
+            "name": "Lufox Digital GmbH",
+            "homepage": "https://www.lufox.de/",
             "role": "Developer"
         }
     ],

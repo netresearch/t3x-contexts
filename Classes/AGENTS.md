@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 <!-- Managed by agent: keep sections & order; edit content, not structure. Last updated: 2026-08-19 -->
 
 # AGENTS.md — Classes/
@@ -148,7 +148,7 @@ $id = $parameterArray['itemFormElID']; // Undefined!
 ## When Stuck
 
 - TYPO3 Core API: https://docs.typo3.org/m/typo3/reference-coreapi/main/en-us/
-- Extension issues: https://github.com/netresearch/t3x-contexts/issues
+- Extension issues: https://github.com/lufox-digital/t3x-contexts/issues
 - TYPO3 Slack: #typo3-cms
 
 ## Extension-Specific Patterns

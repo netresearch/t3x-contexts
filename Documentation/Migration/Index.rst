@@ -1,5 +1,5 @@
 .. SPDX-License-Identifier: CC-BY-4.0
-.. SPDX-FileCopyrightText: Netresearch DTT GmbH
+.. SPDX-FileCopyrightText: Lufox Digital GmbH
 
 .. include:: /Includes.rst.txt
 
@@ -377,5 +377,5 @@ Ensure the extension is properly activated:
 Getting Help
 ------------
 
-- GitHub Issues: https://github.com/netresearch/t3x-contexts/issues
+- GitHub Issues: https://github.com/lufox-digital/t3x-contexts/issues
 - TYPO3 Slack: #ext-contexts channel
