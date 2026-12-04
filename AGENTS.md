@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 <!-- Managed by agent: keep sections & order; edit content, not structure. Last updated: 2026-08-19 -->
 
 # AGENTS.md
@@ -117,7 +117,7 @@ Component map and dependency rules: see [docs/ARCHITECTURE.md](docs/ARCHITECTURE
 
 | Workflow | Purpose |
 |----------|---------|
-| `ci.yml` | Test matrix via reusable `netresearch/typo3-ci-workflows` (PHP 8.2–8.6 × TYPO3 ^13.4/^14.3, MySQL functional tests, coverage upload) |
+| `ci.yml` | Test matrix via reusable `lufox-digital/typo3-ci-workflows` (PHP 8.2–8.6 × TYPO3 ^13.4/^14.3, MySQL functional tests, coverage upload) |
 | `checks.yml` | Consolidated security/quality gate (betterleaks, zizmor, fuzz, license check, CodeQL, Scorecard, dependency review, PR quality) |
 | `harness-verify.yml` | Agent-harness consistency (AGENTS.md budget, references, docs/ structure) |
 | `docs.yml` | Render RST documentation |
@@ -136,7 +136,7 @@ Full list in `.github/workflows/` (labeler, community, template drift, republish
 
 - [TYPO3 Coding Guidelines](https://docs.typo3.org/m/typo3/reference-coreapi/main/en-us/CodingGuidelines/Index.html)
 - [Extension Documentation](https://docs.typo3.org/p/netresearch/contexts/main/en-us/)
-- [GitHub Issues](https://github.com/netresearch/t3x-contexts/issues)
+- [GitHub Issues](https://github.com/lufox-digital/t3x-contexts/issues)
 
 ## Commit Signing
 

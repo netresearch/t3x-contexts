@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Copyright (c) 2025-2026 Netresearch DTT GmbH
+ * Copyright (c) 2025-2026 Lufox Digital GmbH
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
@@ -26,11 +26,11 @@ use const FILTER_VALIDATE_IP;
 /**
  * Matches on the current frontend user IP.
  *
- * @author  Andre Hähnel <andre.haehnel@netresearch.de>
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  Andre Hähnel <andre.haehnel@lufox.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license AGPL-3.0-or-later
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de/
  */
 class IpContext extends AbstractContext
 {

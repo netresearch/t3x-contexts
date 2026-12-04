@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
 # SPDX-License-Identifier: AGPL-3.0-or-later
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 # Validates that ext_emconf.php version matches any semver tag pointing at HEAD.
 # Used as a CaptainHook pre-push hook to prevent pushing mismatched versions.
 set -euo pipefail

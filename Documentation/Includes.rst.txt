@@ -1,11 +1,11 @@
 .. SPDX-License-Identifier: CC-BY-4.0
-.. SPDX-FileCopyrightText: Netresearch DTT GmbH
+.. SPDX-FileCopyrightText: Lufox Digital GmbH
 
 .. This is included by all .rst files
 
 .. |extension_key| replace:: contexts
 .. |extension_name| replace:: Multi-channel Contexts
-.. |vendor_name| replace:: Netresearch
+.. |vendor_name| replace:: Lufox
 
 .. role:: aspect(emphasis)
 .. role:: bash(code)

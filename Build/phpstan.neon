@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 
 # The shared config sets level 10, treatPhpDocTypesAsCertain,
 # reportUnmatchedIgnoredErrors and the other strictness flags, and excludes

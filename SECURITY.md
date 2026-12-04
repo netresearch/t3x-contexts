@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # Security Policy
 
 ## Supported Versions
@@ -10,11 +10,11 @@
 | 4.x     | 12.4, 13.4     | :white_check_mark: security fixes until 2027-01-30 |
 | < 4.0   | 11.5 and older | :x:                                                |
 
-Following the [organisation policy](https://github.com/netresearch/.github/blob/main/SECURITY.md#supported-versions), the previous major version receives security fixes for six months after the next major release. 5.0.1, the first release with the 5.x code, was published on 2026-07-30; the `v5.0.0` tag carries 4.x code (see [CHANGELOG.md](CHANGELOG.md)).
+Following the [organisation policy](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#supported-versions), the previous major version receives security fixes for six months after the next major release. 5.0.1, the first release with the 5.x code, was published on 2026-07-30; the `v5.0.0` tag carries 4.x code (see [CHANGELOG.md](CHANGELOG.md)).
 
 ## Reporting a Vulnerability
 
-If you discover a security vulnerability within this extension, please report via [GitHub Security Advisories](https://github.com/netresearch/t3x-contexts/security/advisories/new).
+If you discover a security vulnerability within this extension, please report via [GitHub Security Advisories](https://github.com/lufox-digital/t3x-contexts/security/advisories/new).
 
 **Please do not report security vulnerabilities through public GitHub issues.**
 

@@ -1,5 +1,5 @@
 .. SPDX-License-Identifier: CC-BY-4.0
-.. SPDX-FileCopyrightText: Netresearch DTT GmbH
+.. SPDX-FileCopyrightText: Lufox Digital GmbH
 
 .. include:: /Includes.rst.txt
 
@@ -62,10 +62,10 @@ Requirements
 Related Extensions
 ==================
 
-Additional context types are available through companion extensions by Netresearch:
+Additional context types are available through companion extensions by Lufox:
 
-`contexts_geolocation <https://github.com/netresearch/t3x-contexts_geolocation>`__
+`contexts_geolocation <https://github.com/lufox-digital/t3x-contexts_geolocation>`__
    Location-based contexts: continent, country, and area detection.
 
-`contexts_wurfl <https://github.com/netresearch/t3x-contexts_wurfl>`__
+`contexts_wurfl <https://github.com/lufox-digital/t3x-contexts_wurfl>`__
    Device-based contexts: phone, tablet, TV detection, screen sizes, browser capabilities.

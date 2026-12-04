@@ -28,7 +28,7 @@ Examples of unacceptable behavior:
 ## Enforcement
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
-reported to the project team at [opensource@netresearch.de](mailto:opensource@netresearch.de).
+reported to the project team at [opensource@lufox.de](mailto:opensource@lufox.de).
 
 ## Attribution
 
