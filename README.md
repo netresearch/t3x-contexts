@@ -16,7 +16,7 @@
   <a href="https://github.com/lufox-digital/t3x-contexts/actions/workflows/ci.yml"><img src="https://github.com/lufox-digital/t3x-contexts/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://codecov.io/gh/netresearch/t3x-contexts"><img src="https://codecov.io/gh/netresearch/t3x-contexts/graph/badge.svg" alt="Codecov"></a>
   <a href="https://github.com/lufox-digital/t3x-contexts/actions/workflows/docs.yml"><img src="https://github.com/lufox-digital/t3x-contexts/actions/workflows/docs.yml/badge.svg" alt="Documentation"></a>
-  <a href="https://scorecard.dev/viewer/?uri=github.com/netresearch/t3x-contexts"><img src="https://api.scorecard.dev/projects/github.com/netresearch/t3x-contexts/badge" alt="OpenSSF Scorecard"></a>
+  <a href="https://scorecard.dev/viewer/?uri=github.com/lufox-digital/t3x-contexts"><img src="https://api.scorecard.dev/projects/github.com/lufox-digital/t3x-contexts/badge" alt="OpenSSF Scorecard"></a>
   <a href="https://www.bestpractices.dev/projects/11854"><img src="https://www.bestpractices.dev/projects/11854/badge" alt="OpenSSF Best Practices"></a>
   <a href="https://phpstan.org/"><img src="https://img.shields.io/badge/PHPStan-level%2010-brightgreen.svg" alt="PHPStan"></a>
   <a href="https://www.php.net/"><img src="https://img.shields.io/badge/PHP-8.2--8.6-blue.svg" alt="PHP 8.2-8.6"></a>
